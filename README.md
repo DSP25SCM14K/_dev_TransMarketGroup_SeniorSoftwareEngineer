@@ -1,6 +1,6 @@
 # Dev Kumar — Senior Software Engineer · C++ Portfolio
 
-Static responsive portfolio for the Senior Software Engineer · C++ résumé. It preserves all 15 professional experience bullets, includes the supplied project links, and only shows demo links where a demo URL was provided. The site uses role-specific animated background artwork and an interactive experience/project layout. It contains no LinkedIn link or footer.
+Static responsive portfolio for the Senior Software Engineer · C++ résumé. The experience heading for the Tata tenure is normalized to “Tata Group” per the requested display name; the source résumé labels that employer “Tata Steel.” It preserves all 15 professional experience bullets, includes the supplied project links, and only shows demo links where a demo URL was provided. The site uses role-specific animated background artwork and an interactive experience/project layout. It contains no LinkedIn link or footer.
 
 ## Company and role research
 
